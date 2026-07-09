@@ -1,0 +1,14 @@
+{
+  "name": "skillmd-doctor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Agent-facing SKILL.md analyzer and endpoint probe for NandaHack.",
+  "scripts": {
+    "test": "node --test",
+    "check": "npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
