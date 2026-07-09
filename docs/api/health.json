@@ -1,0 +1,6 @@
+{
+  "ok": true,
+  "service": "SkillMD Doctor Contract Pack",
+  "mode": "static-fallback",
+  "source_repo": "https://github.com/nonggde/skillmd-doctor"
+}

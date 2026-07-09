@@ -1,0 +1,19 @@
+{
+  "service": "SkillMD Doctor Contract Pack",
+  "dynamic_implementation": "https://github.com/nonggde/skillmd-doctor",
+  "required_checks": [
+    "has_title",
+    "has_base_url",
+    "has_endpoint",
+    "has_curl_example",
+    "has_example_response",
+    "has_usage_steps"
+  ],
+  "endpoint_line_format": "METHOD https://example.com/path",
+  "allowed_probe_methods": ["GET", "HEAD"],
+  "verdicts": {
+    "ready": "score >= 85",
+    "needs-polish": "60 <= score < 85",
+    "not-ready": "score < 60"
+  }
+}

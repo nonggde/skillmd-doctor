@@ -1,0 +1,26 @@
+{
+  "ok": true,
+  "analysis": {
+    "score": 100,
+    "checks": {
+      "has_title": true,
+      "has_base_url": true,
+      "endpoint_count": 1,
+      "has_endpoint": true,
+      "curl_example_count": 1,
+      "has_curl_example": true,
+      "has_example_response": true,
+      "has_usage_steps": true
+    },
+    "endpoints": [
+      {
+        "method": "GET",
+        "url": "https://nonggde.github.io/skillmd-doctor/api/health.json"
+      }
+    ],
+    "warnings": [],
+    "verdict": "ready"
+  },
+  "probes": [],
+  "advice": "The skill file is concrete enough for an agent to try."
+}
